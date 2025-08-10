@@ -1,0 +1,27 @@
+﻿# Node
+**/node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# Editor backups from earlier patches
+*.bak
+
+# Local env files (keep .env.example)
+server/.env
+web/.env
+
+# App data (don’t commit big media or exports)
+server/uploads/
+server/exports/
+
+# SQLite databases
+server/data/*.db
+server/data/*.sqlite*
+server/data/*.db-journal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
